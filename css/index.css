@@ -1,3 +1,9 @@
-
+@font-face {
+  font-family: Mulish-Regular;
+  src: url(../fonts/Mulish-Regular.ttf);
+}
+body {
+  font-family: Mulish-Regular;
+}
 
 /*# sourceMappingURL=index.css.map */
