@@ -10,3 +10,12 @@
         justify-content: flex-end;
     }
 }
+
+.align-vertically {
+    display: flex;
+    flex-direction: column;
+
+    .center-content-vertically {
+        justify-content: center;
+    }
+}
