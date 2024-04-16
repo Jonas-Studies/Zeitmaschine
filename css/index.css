@@ -13,6 +13,14 @@
   justify-content: flex-end;
 }
 
+.align-vertically {
+  display: flex;
+  flex-direction: column;
+}
+.align-vertically .center-content-vertically, .align-vertically .navbar {
+  justify-content: center;
+}
+
 .navbar {
   color: rgb(247, 247, 247);
   background-color: rgb(53, 53, 53);
