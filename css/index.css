@@ -75,6 +75,27 @@
   color: rgb(153, 153, 153);
 }
 
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
+.footer-column .footer-column-headline {
+  margin-bottom: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  color: rgb(68, 68, 68);
+}
+.footer-column .footer-column-link {
+  font-size: 16px;
+  color: rgb(100, 109, 117);
+  text-decoration: none;
+}
+.footer-column .footer-column-link:hover {
+  text-decoration: underline;
+}
+
 body {
   margin: 0px;
   padding: 0px;
@@ -91,6 +112,13 @@ header {
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  background-color: rgb(245, 245, 245);
 }
 
 /*# sourceMappingURL=index.css.map */
