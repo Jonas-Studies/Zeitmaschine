@@ -2,29 +2,6 @@
   font-family: Mulish-Regular;
   src: url(../fonts/Mulish-Regular.ttf);
 }
-.title {
-  width: 80%;
-  display: flex;
-  flex-direction: column;
-  font-size: 40px;
-  font-weight: bold;
-  color: rgb(247, 247, 247);
-}
-.title .title-intro {
-  font-size: 12px;
-  color: rgba(255, 255, 255, 0.7);
-}
-.title .title-subtitle {
-  font-size: 14px;
-  font-weight: normal;
-  letter-spacing: 1px;
-  text-decoration: none;
-  color: rgb(247, 247, 247);
-}
-.title .title-subtitle:hover {
-  text-decoration: underline;
-}
-
 .navbar {
   display: flex;
   flex-direction: row;
@@ -49,6 +26,29 @@
   color: inherit;
 }
 .navbar .navbar-link:hover {
+  text-decoration: underline;
+}
+
+.title {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  font-size: 40px;
+  font-weight: bold;
+  color: rgb(247, 247, 247);
+}
+.title .title-intro {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+.title .title-subtitle {
+  font-size: 14px;
+  font-weight: normal;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: rgb(247, 247, 247);
+}
+.title .title-subtitle:hover {
   text-decoration: underline;
 }
 
