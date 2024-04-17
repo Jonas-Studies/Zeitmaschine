@@ -21,6 +21,29 @@
   justify-content: center;
 }
 
+.title {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  font-size: 40px;
+  font-weight: bold;
+  color: rgb(247, 247, 247);
+}
+.title .title-intro {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+.title .title-subtitle {
+  font-size: 14px;
+  font-weight: normal;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: rgb(247, 247, 247);
+}
+.title .title-subtitle:hover {
+  text-decoration: underline;
+}
+
 .navbar {
   color: rgb(247, 247, 247);
   background-color: rgb(53, 53, 53);
@@ -50,13 +73,15 @@ body {
   font-family: Mulish-Regular;
 }
 
-.title {
+header {
   height: 700px;
   width: 100%;
   background-image: url("../images/delorean-palm-unsplash.jpg");
   background-position: top;
   background-repeat: no-repeat;
   background-size: cover;
+  display: flex;
+  flex-direction: column;
 }
 
 /*# sourceMappingURL=index.css.map */

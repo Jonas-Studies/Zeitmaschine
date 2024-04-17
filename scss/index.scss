@@ -1,4 +1,5 @@
 @import "./fonts.scss";
+@import "./colors.scss";
 @import "./components.scss";
 
 body {
@@ -8,7 +9,7 @@ body {
     font-family: Mulish-Regular;
 }
 
-.title {
+header {
     height: 700px;
     width: 100%;
 
@@ -16,4 +17,7 @@ body {
     background-position: top;
     background-repeat: no-repeat;
     background-size: cover;
+
+    display: flex;
+    flex-direction: column;
 }
