@@ -1,6 +1,8 @@
 .title {
     width: 80%;
 
+    align-self: center;
+
     display: flex;
     flex-direction: column;
 
@@ -16,7 +18,7 @@
         font-weight: bold;
 
         color: $text_color_inverted;
-
+        
         padding-bottom: 24px;
     }
 
