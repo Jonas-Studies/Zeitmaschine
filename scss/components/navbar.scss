@@ -1,9 +1,8 @@
-@import "../positioning.scss";
-
 .navbar {
-    @extend .align-horizontally;
-    @extend .align-content-right;
-    @extend .center-content-vertically;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
 
     color: rgb(247, 247, 247);
     background-color: rgb(53, 53, 53);

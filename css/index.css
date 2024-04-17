@@ -25,26 +25,11 @@
   text-decoration: underline;
 }
 
-.align-horizontally, .navbar {
+.navbar {
   display: flex;
   flex-direction: row;
-}
-.align-horizontally .center-content-vertically, .align-horizontally .navbar, .navbar .center-content-vertically, .navbar .navbar {
-  align-items: center;
-}
-.align-horizontally .align-content-right, .align-horizontally .navbar, .navbar .align-content-right, .navbar .navbar {
   justify-content: flex-end;
-}
-
-.align-vertically {
-  display: flex;
-  flex-direction: column;
-}
-.align-vertically .center-content-vertically, .align-vertically .navbar {
-  justify-content: center;
-}
-
-.navbar {
+  align-items: center;
   color: rgb(247, 247, 247);
   background-color: rgb(53, 53, 53);
   padding: 10px;
