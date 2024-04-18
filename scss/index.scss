@@ -2,6 +2,8 @@
 @import "./colors.scss";
 @import "./components/navbar.scss";
 @import "./components/title.scss";
+@import "./components/infocard.scss";
+@import "./components/footer.scss";
 
 body {
     margin: 0px;
@@ -21,4 +23,13 @@ header {
 
     display: flex;
     flex-direction: column;
+    align-items: center;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    
+    background-color: rgb(245, 245, 245);
 }
