@@ -5,9 +5,6 @@
     margin-top: 48px;
     margin-left: 50px;
 
-    font-size: 16px;
-    font-weight: normal;
-
     .infocard-icon {
         width: 32px;
         height: 32px;
@@ -22,6 +19,8 @@
     }
 
     .infocard-text {
+        font-size: 16px;
+        font-weight: normal;
         line-height: 30px;
         color: rgb(153, 153, 153);
     }
@@ -31,18 +30,39 @@
     display: flex;
     flex-direction: row;
 
-    font-size: 16px;
-    font-weight: normal;
+    width: 26%;
+    padding: 3%;
 
-    background-color: rgb(53, 53, 53);
-    color: rgb(187, 187, 187);
+    background-color: $background_color_inverted;
 
     .infocard-icon {
         width: 45px;
         height: 45px;
+
+        padding-right: 24px;
+    }
+
+    .infocard-texts {
+        display: flex;
+        flex-direction: column;
     }
 
     .infocard-headline {
-        color: rgb(247, 247, 247);
+        padding-bottom: 24px;
+
+        color: $text_color_inverted;
+    }
+
+    .infocard-text {
+        font-size: 16px;
+        font-weight: normal;
+
+        color: rgb(187, 187, 187);
+
+        visibility: collapse;
+
+        @media screen and (min-width: 950px) {
+            visibility: visible;
+        }
     }
 }
