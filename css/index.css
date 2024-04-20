@@ -180,19 +180,19 @@ header .infocards {
   }
 }
 
-.content {
+#content {
   display: flex;
   flex-direction: column;
   width: 100%;
 }
 @media screen and (min-width: 750px) {
-  .content {
+  #content {
     flex-direction: row;
     width: 700px;
   }
 }
 @media screen and (min-width: 950px) {
-  .content {
+  #content {
     width: 80%;
   }
 }
