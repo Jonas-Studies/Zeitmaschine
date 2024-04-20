@@ -61,7 +61,7 @@
 
         visibility: collapse;
 
-        @media screen and (min-width: 950px) {
+        @media screen and (min-width: $second_breakpoint) {
             visibility: visible;
         }
     }
