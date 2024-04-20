@@ -11,7 +11,7 @@
     background-color: $background_color_inverted;
     color: $text_color_inverted;
 
-    @media screen and (min-width: $second_breakpoint) {
+    @media screen and (min-width: $first_breakpoint) {
         background-color: transparent;
     }
 
