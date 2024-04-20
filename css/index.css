@@ -5,28 +5,33 @@
 .navbar {
   display: flex;
   flex-direction: row;
-  justify-content: flex-end;
+  justify-content: space-around;
   align-items: center;
   width: 100%;
+  padding: 10px;
   background-color: rgb(53, 53, 53);
   color: rgb(247, 247, 247);
-  padding: 10px;
-  gap: 30px;
 }
 .navbar .navbar-title {
-  flex-grow: 100;
+  flex-grow: 1;
   font-size: 24px;
   font-weight: bolder;
 }
-.navbar .navbar-link {
+.navbar .navbar-links {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.navbar .navbar-links .navbar-link {
   font-size: 13px;
   font-weight: bold;
   text-decoration: none;
 }
-.navbar .navbar-link:visited, .navbar .navbar-link:active {
+.navbar .navbar-links .navbar-link:visited, .navbar .navbar-links .navbar-link:active {
   color: inherit;
 }
-.navbar .navbar-link:hover {
+.navbar .navbar-links .navbar-link:hover {
   text-decoration: underline;
 }
 
