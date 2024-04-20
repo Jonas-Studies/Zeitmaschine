@@ -12,7 +12,7 @@
   background-color: rgb(53, 53, 53);
   color: rgb(247, 247, 247);
 }
-@media screen and (min-width: 950px) {
+@media screen and (min-width: 750px) {
   .navbar {
     background-color: transparent;
   }
@@ -178,6 +178,9 @@ header .infocards {
   header .infocards {
     visibility: visible;
   }
+}
+header .infocards .infocard-iconLeft-inverted + .infocard-iconLeft-inverted {
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 #content {

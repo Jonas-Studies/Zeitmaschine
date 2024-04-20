@@ -43,6 +43,10 @@ header {
         @media only screen and (min-width: $first_breakpoint) {
             visibility: visible;
         }
+
+        .infocard-iconLeft-inverted + .infocard-iconLeft-inverted {
+            border-left: 1px solid rgba(255, 255, 255, 0.08);
+        }
     }
 }
 
