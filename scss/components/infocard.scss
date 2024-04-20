@@ -26,3 +26,23 @@
         color: rgb(153, 153, 153);
     }
 }
+
+.infocard-iconLeft-inverted {
+    display: flex;
+    flex-direction: row;
+
+    font-size: 16px;
+    font-weight: normal;
+
+    background-color: rgb(53, 53, 53);
+    color: rgb(187, 187, 187);
+
+    .infocard-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    .infocard-headline {
+        color: rgb(247, 247, 247);
+    }
+}

@@ -23,7 +23,17 @@ header {
 
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     align-items: center;
+
+    .infocards {
+        align-self: flex-end;
+
+        display: flex;
+        flex-direction: row;
+
+        visibility: hidden;
+    }
 }
 
 footer {

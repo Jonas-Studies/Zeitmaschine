@@ -80,6 +80,22 @@
   color: rgb(153, 153, 153);
 }
 
+.infocard-iconLeft-inverted {
+  display: flex;
+  flex-direction: row;
+  font-size: 16px;
+  font-weight: normal;
+  background-color: rgb(53, 53, 53);
+  color: rgb(187, 187, 187);
+}
+.infocard-iconLeft-inverted .infocard-icon {
+  width: 45px;
+  height: 45px;
+}
+.infocard-iconLeft-inverted .infocard-headline {
+  color: rgb(247, 247, 247);
+}
+
 .footer-column {
   display: flex;
   flex-direction: column;
@@ -116,7 +132,14 @@ header {
   background-size: cover;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   align-items: center;
+}
+header .infocards {
+  align-self: flex-end;
+  display: flex;
+  flex-direction: row;
+  visibility: hidden;
 }
 
 footer {
