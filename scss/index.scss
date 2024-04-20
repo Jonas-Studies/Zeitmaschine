@@ -5,7 +5,8 @@ $second_breakpoint: 950px;
 @import "./colors.scss";
 @import "./components/navbar.scss";
 @import "./components/title.scss";
-@import "./components/infocard.scss";
+@import "./components/infocards/infocard.scss";
+@import "./components/infocards/infocard_iconLeft_inverted.scss";
 @import "./components/footer.scss";
 
 body {

@@ -1,31 +1,3 @@
-.infocard {
-    display: flex;
-    flex-direction: column;
-
-    margin-top: 48px;
-    margin-left: 50px;
-
-    .infocard-icon {
-        width: 32px;
-        height: 32px;
-
-        padding-bottom: 16px;
-    }
-
-    .infocard-headline {
-        color: rgb(51, 51, 51);
-
-        padding-bottom: 8px;
-    }
-
-    .infocard-text {
-        font-size: 16px;
-        font-weight: normal;
-        line-height: 30px;
-        color: rgb(153, 153, 153);
-    }
-}
-
 .infocard-iconLeft-inverted {
     display: flex;
     flex-direction: row;
