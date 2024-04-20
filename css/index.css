@@ -12,10 +12,20 @@
   background-color: rgb(53, 53, 53);
   color: rgb(247, 247, 247);
 }
+@media screen and (min-width: 950px) {
+  .navbar {
+    background-color: transparent;
+  }
+}
 .navbar .navbar-title {
   flex-grow: 1;
   font-size: 24px;
   font-weight: bolder;
+}
+@media screen and (min-width: 950px) {
+  .navbar .navbar-title {
+    padding-left: 72px;
+  }
 }
 .navbar .navbar-links {
   flex-grow: 1;

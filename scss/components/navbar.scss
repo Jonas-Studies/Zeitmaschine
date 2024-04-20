@@ -11,11 +11,19 @@
     background-color: $background_color_inverted;
     color: $text_color_inverted;
 
+    @media screen and (min-width: $second_breakpoint) {
+        background-color: transparent;
+    }
+
     .navbar-title {
         flex-grow: 1;
 
         font-size: 24px;
         font-weight: bolder;
+
+        @media screen and (min-width: $second_breakpoint) {
+            padding-left: 72px;
+        }
     }
 
     .navbar-links {
