@@ -34,10 +34,11 @@ header {
     justify-content: space-between;
 
     .infocards {
-        align-self: flex-end;
-
         display: flex;
         flex-direction: row;
+	justify-content: flex-end;
+
+	width: 100%;
 
         visibility: hidden;
 
@@ -54,6 +55,8 @@ header {
 #content {
     display: flex;
     flex-direction: column;
+    
+    margin-top: 48px;
 
     width: 100%;
 
@@ -72,6 +75,9 @@ footer {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
+    
+    padding-top: 40px;
+    padding-bottom: 60px;
 
     width: 100%;
     
