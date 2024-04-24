@@ -17,7 +17,7 @@
         font-size: 40px;
         font-weight: bold;
 
-        color: $text_color_inverted;
+        color: rgb(247, 247, 247);
         
         padding-bottom: 24px;
     }
@@ -28,7 +28,7 @@
         letter-spacing: 1px;
 
         text-decoration: none;
-        color: $text_color_inverted;
+        color: rgb(247, 247, 247);
 
         &:hover {
             text-decoration: underline;

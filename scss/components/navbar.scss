@@ -8,8 +8,8 @@
 
     padding: 10px;
 
-    background-color: $background_color_inverted;
-    color: $text_color_inverted;
+    background-color: rgb(53, 53, 53);
+    color: rgb(247, 247, 247);
 
     @media screen and (min-width: $first_breakpoint) {
         background-color: transparent;
