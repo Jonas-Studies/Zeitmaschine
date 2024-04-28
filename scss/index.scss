@@ -5,7 +5,7 @@ $second_breakpoint: 950px;
 @import "./components/navbar.scss";
 @import "./components/title.scss";
 @import "./components/infocards/infocard.scss";
-@import "./components/infocards/infocard_iconLeft_inverted.scss";
+@import "./components/infocards/infocard_dark.scss";
 @import "./components/footer.scss";
 
 body {
@@ -45,7 +45,7 @@ header {
             visibility: visible;
         }
 
-        .infocard-iconLeft-inverted + .infocard-iconLeft-inverted {
+        .infocard-dark + .infocard-dark {
             border-left: 1px solid rgba(255, 255, 255, 0.08);
         }
     }

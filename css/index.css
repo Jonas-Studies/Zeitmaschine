@@ -72,30 +72,30 @@
     line-height: 30px;
     color: #999999; }
 
-.infocard-iconLeft-inverted {
+.infocard-dark {
   display: flex;
   flex-direction: row;
   width: 26%;
   padding: 3%;
   background-color: #353535; }
-  .infocard-iconLeft-inverted .infocard-icon {
+  .infocard-dark .infocard-icon {
     width: 45px;
     height: 45px;
     padding-right: 24px; }
-  .infocard-iconLeft-inverted .infocard-texts {
+  .infocard-dark .infocard-texts {
     display: flex;
     flex-direction: column; }
-    .infocard-iconLeft-inverted .infocard-texts .infocard-headline {
+    .infocard-dark .infocard-texts .infocard-headline {
       padding-bottom: 24px;
       color: #f7f7f7; }
-    .infocard-iconLeft-inverted .infocard-texts .infocard-text {
+    .infocard-dark .infocard-texts .infocard-text {
       font-size: 16px;
       font-weight: normal;
       line-height: 24px;
       color: #bbbbbb;
       visibility: collapse; }
       @media screen and (min-width: 950px) {
-        .infocard-iconLeft-inverted .infocard-texts .infocard-text {
+        .infocard-dark .infocard-texts .infocard-text {
           visibility: visible; } }
 
 .footer-column {
@@ -140,7 +140,7 @@ header {
     @media only screen and (min-width: 750px) {
       header .infocards {
         visibility: visible; } }
-    header .infocards .infocard-iconLeft-inverted + .infocard-iconLeft-inverted {
+    header .infocards .infocard-dark + .infocard-dark {
       border-left: 1px solid rgba(255, 255, 255, 0.08); }
 
 #content {
